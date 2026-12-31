@@ -11,7 +11,7 @@ using UnityEngine.UI;
 
 namespace DarkerThanDarkness
 {
-    [BepInPlugin("local.hulin.darkerthandarkness", "Darker Than Darkness", "0.3.10")]
+    [BepInPlugin("local.hulin.darkerthandarkness", "Darker Than Darkness", "0.3.11")]
     public sealed partial class Plugin : BaseUnityPlugin
     {
         internal const string BossId = "dtd_scarlet_girl";
